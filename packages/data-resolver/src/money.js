@@ -5,12 +5,13 @@
  *  sign. A currency with no sign keeps its code. */
 const SIGNS = { us: { USD: 'US$', CAD: 'CA$' }, dollar: { USD: '$', CAD: 'CA$' } };
 
-/** "USD 10,000", "CAD 20,000–30,000 p.a.", or null; in a `style`, "US$10,000",
- *  "$10,000", "CA$20,000–30,000 p.a.". The code is the default. */
+/** Formats a currency or a unit-bearing quantity, e.g. "USD 10,000",
+ *  "CAD 20,000–30,000 p.a.", or "13.6 hours". */
 export function money(a, style) {
   if (!a) return null;
   const n = (v) => v.toLocaleString('en-US');
   const span = a.valueMax ? `${n(a.value)}–${n(a.valueMax)}` : n(a.value);
+  if (a.unit) return `${span} ${a.unit}${a.perAnnum ? ' p.a.' : ''}`;
   const sign = SIGNS[style]?.[a.currency];
   return `${sign ?? `${a.currency} `}${span}${a.perAnnum ? ' p.a.' : ''}`;
 }

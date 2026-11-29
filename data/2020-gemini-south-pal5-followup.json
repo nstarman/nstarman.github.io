@@ -9,6 +9,7 @@
   "tier": "major",
   "funder": "Gemini Observatory",
   "role": "PI",
-  "details": "13.6 hours awarded",
+  "amount": { "unit": "hours", "value": 13.6 },
+  "details": "GS-2020A-Q-206; GS-2021A-Q-221",
   "tags": ["gemini", "palomar-5", "stellar-streams"]
 }
