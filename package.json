@@ -46,6 +46,6 @@
     "@nstarkman/data-resolver": "*",
     "@nstarkman/research-kit": "*",
     "@nstarkman/site-layout": "*",
-    "astro": "^7.4.2"
+    "astro": "^7.4.13"
   }
 }
