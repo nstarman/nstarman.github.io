@@ -1,0 +1,21 @@
+{
+  "$schema": "../schema/item.schema.json",
+  "id": "access-discover-euclid-dwarf-streams",
+  "type": "grant",
+  "cvs": ["np", "2page"],
+  "date": { "start": "2025-02", "end": "2027-02" },
+  "title": "ACCESS Discover: Euclid’s Shining Light on Dwarf Galaxies and Stellar Streams",
+  "shortTitle": "ACCESS Discover PHY250058",
+  "tier": "major",
+  "funder": "NSF ACCESS",
+  "role": "Co-I",
+  "summary": "750,000 ACCESS Credits awarded",
+  "details": "Approved exchanges include 6,398 Stampede-3 node-hours and Bridges-2 storage",
+  "links": [
+    {
+      "rel": "homepage",
+      "url": "https://allocations.access-ci.org/"
+    }
+  ],
+  "tags": ["computing", "access"]
+}
