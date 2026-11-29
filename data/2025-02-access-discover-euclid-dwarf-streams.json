@@ -10,12 +10,13 @@
   "funder": "NSF ACCESS",
   "role": "Co-I",
   "summary": "750,000 ACCESS Credits awarded",
-  "details": "Approved exchanges include 6,398 Stampede-3 node-hours and Bridges-2 storage",
+  "details": "Also awarded: 5,000 Bridges-2 GPU hours, 10,521 Bridges-2 core-hours, 5,951 GB Bridges-2 storage, and 2,000 GB TACC Ranch archival storage",
   "links": [
     {
       "rel": "homepage",
       "url": "https://allocations.access-ci.org/"
     }
   ],
-  "tags": ["computing", "access"]
+  "tags": ["computing", "access"],
+  "amount": { "unit": "node-hours", "value": 6398 }
 }
