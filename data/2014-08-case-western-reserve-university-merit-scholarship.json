@@ -1,8 +1,8 @@
 {
   "$schema": "../schema/item.schema.json",
   "id": "case-western-reserve-university-merit-scholarship",
-  "type": "award",
-  "cvs": [],
+  "type": "fellowship",
+  "cvs": ["np"],
   "date": {
     "start": "2014-08",
     "end": "2018"
