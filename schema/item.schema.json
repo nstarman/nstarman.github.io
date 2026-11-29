@@ -1171,9 +1171,10 @@
     "amount": {
       "type": "object",
       "additionalProperties": false,
-      "required": [
-        "currency",
-        "value"
+      "required": ["value"],
+      "oneOf": [
+        { "required": ["currency"], "not": { "required": ["unit"] } },
+        { "required": ["unit"], "not": { "required": ["currency"] } }
       ],
       "properties": {
         "currency": {
@@ -1183,6 +1184,11 @@
             "EUR",
             "GBP"
           ]
+        },
+        "unit": {
+          "type": "string",
+          "minLength": 1,
+          "description": "A non-currency unit displayed after the value, such as `hours`."
         },
         "value": {
           "type": "number",

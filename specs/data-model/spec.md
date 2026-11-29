@@ -216,11 +216,13 @@ fetched fields (`specs/refresh/spec.md`).
 
 ### Amounts
 
-- **FR-034** An `amount` is `{ currency, value, valueMax?, perAnnum? }` and is shown
-  by the one formatter `money()`: with its code, `USD 360,000`, `CAD 20,000–30,000
+- **FR-034** An `amount` is either `{ currency, value, valueMax?, perAnnum? }` or
+  `{ unit, value, valueMax?, perAnnum? }` and is shown by the formatter `money()`:
+  with its currency code, `USD 360,000`, `CAD 20,000–30,000
   p.a.`, unless a style is asked for. The CV builder's Currency menu asks for `us`
   (the D replaced by a sign: `US$360,000`, `CA$23,000`) or `dollar` (`$360,000`,
-  `CA$23,000`); a currency with no sign keeps its code in every style. The style
+  `CA$23,000`); a currency with no sign keeps its code in every style. A unit is
+  printed after the value, as in `13.6 hours`. The style
   is a choice for a CV, saved in a selection as `currency`, and the builder's
   page shows its amounts in it; the website always uses codes. A figure in prose
   is written once, as the token `{amount}` in `details`, `detailsComplete` or

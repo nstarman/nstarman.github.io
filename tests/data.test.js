@@ -360,6 +360,11 @@ describe('money', () => {
       .toBe('CAD 20,000\u201330,000 p.a.');
   });
 
+  it('formats unit-bearing allocations after the value', () => {
+    expect(money({ unit: 'hours', value: 13.6 })).toBe('13.6 hours');
+    expect(money({ unit: 'hours', value: 13.6 }, 'us')).toBe('13.6 hours');
+  });
+
   it('writes the currency as asked: US$ and CA$, or $ and CA$, a code where there is no sign', () => {
     const usd = { currency: 'USD', value: 360000 };
     const cad = { currency: 'CAD', value: 20000, valueMax: 30000, perAnnum: true };
