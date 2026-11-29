@@ -2,14 +2,13 @@
   "$schema": "../schema/item.schema.json",
   "id": "gemini-south-pal5-followup",
   "type": "grant",
-  "cvs": ["np", "2page", "1page"],
+  "cvs": ["np"],
   "date": { "start": "2020", "end": "2021" },
   "title": "Gemini South: Palomar 5 Spectroscopic Follow-up",
   "shortTitle": "Gemini South Pal 5",
   "tier": "major",
   "funder": "Gemini Observatory",
   "role": "PI",
-  "summary": "13.6 hours awarded under GS-2020A-Q-206",
-  "details": "Observed under GS-2021A-Q-221",
+  "details": "13.6 hours awarded",
   "tags": ["gemini", "palomar-5", "stellar-streams"]
 }
