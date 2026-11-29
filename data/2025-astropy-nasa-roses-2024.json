@@ -1,0 +1,14 @@
+{
+  "$schema": "../schema/item.schema.json",
+  "id": "astropy-nasa-roses-2024",
+  "type": "grant",
+  "cvs": ["np"],
+  "date": {"start": "2025", "end": "2030"},
+  "title": "NASA ROSES 2024: Investing in the Astropy Project",
+  "tier": "major",
+  "funder": "NASA",
+  "role": "Coordination Committee member",
+  "details": "Project award; PI: Erik Tollerud.",
+  "amount": {"currency": "USD", "value": 1819933},
+  "links": [{"rel": "homepage", "url": "https://www.ipac.caltech.edu/news/342"}]
+}
