@@ -9,7 +9,7 @@
   "tier": "major",
   "funder": "Gemini Observatory",
   "role": "PI",
-  "summary": "13.6 hours awarded; re-approved and observed in 2021A",
-  "details": "GS-2020A-Q-206 was canceled during COVID-19 and re-approved as GS-2021A-Q-221",
+  "summary": "13.6 hours awarded under GS-2020A-Q-206",
+  "details": "Observed under GS-2021A-Q-221",
   "tags": ["gemini", "palomar-5", "stellar-streams"]
 }
