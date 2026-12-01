@@ -297,11 +297,25 @@
       "description": "A Wadler–Lindig pretty printer for Python"
     },
     {
+      "repo": "GalacticDynamics/galactoPINNs",
+      "url": "https://github.com/GalacticDynamics/galactoPINNs",
+      "first": "2026-01-26",
+      "prs": 3,
+      "description": null
+    },
+    {
       "repo": "jorenham/optype",
       "url": "https://github.com/jorenham/optype",
       "first": "2026-01-28",
       "prs": 3,
       "description": "Opinionated typing package for precise type hints in Python"
+    },
+    {
+      "repo": "simplistix/sybil",
+      "url": "https://github.com/simplistix/sybil",
+      "first": "2026-08-11",
+      "prs": 1,
+      "description": "Automated testing for the examples in your documentation."
     },
     {
       "repo": "beartype/bearshape",
