@@ -19,6 +19,11 @@
       "from": "nstarman/figpress-apps"
     },
     {
+      "name": "graphify-setup",
+      "description": "Wires graphify into a repository with the code graph committed, rebuilt on every commit and merged without conflicts, and documented where both contributors and coding agents will find it.",
+      "href": "https://github.com/nstarman/skills/tree/main/graphify-setup"
+    },
+    {
       "name": "hybrid-compute",
       "description": "Splits a research project between a laptop and a Slurm cluster: edit locally, run jobs on the cluster, and sync code and results through a private git repo. Ships profiles for MIT's Engaging and subMIT.",
       "href": "https://github.com/nstarman/skills/tree/main/hybrid-compute"
