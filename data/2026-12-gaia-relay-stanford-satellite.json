@@ -1,0 +1,20 @@
+{
+  "$schema": "../schema/item.schema.json",
+  "id": "gaia-relay-stanford-satellite",
+  "type": "presentation",
+  "cvs": [
+    "np"
+  ],
+  "date": {
+    "start": "2026-12"
+  },
+  "title": "Gaia Relay: Stanford Satellite",
+  "kind": "attended",
+  "location": "Stanford, CA, USA",
+  "links": [
+    {
+      "rel": "event",
+      "url": "https://gaia.lol/2026-relay-stanford.html"
+    }
+  ]
+}
