@@ -1,0 +1,64 @@
+{
+  "$schema": "../schema/item.schema.json",
+  "id": "atlas-aliqa-uma-spur",
+  "type": "publication",
+  "cvs": [
+    "np"
+  ],
+  "date": {
+    "start": "2026-12"
+  },
+  "title": "A spur enters the fray: a new off-track feature in ATLAS–Aliqa Uma from Gaia DR4 and DES",
+  "shortTitle": "A Spur Enters the Fray",
+  "nickTitle": "A Spur Enters the Fray",
+  "status": "submitted",
+  "entryType": "misc",
+  "refereed": "journal",
+  "authors": [
+    {
+      "family": "Tavangar",
+      "given": "Kiyan",
+      "orcid": "0000-0001-6584-6144"
+    },
+    {
+      "family": "Price-Whelan",
+      "given": "Adrian M.",
+      "orcid": "0000-0003-0872-7098"
+    },
+    {
+      "family": "Chandra",
+      "given": "Vedant"
+    },
+    {
+      "family": "Starkman",
+      "given": "Nathaniel",
+      "me": true,
+      "orcid": "0000-0003-3954-3291"
+    },
+    {
+      "family": "Nibauer",
+      "given": "Jacob",
+      "orcid": "0000-0001-8042-5794"
+    },
+    {
+      "family": "Johnston",
+      "given": "Kathryn V.",
+      "orcid": "0000-0001-6244-6727"
+    }
+  ],
+  "arxiv": "2612.15636",
+  "primaryClass": "astro-ph.GA",
+  "links": [
+    {
+      "rel": "preprint",
+      "url": "https://arxiv.org/abs/2612.15636",
+      "label": "arXiv:2612.15636"
+    }
+  ],
+  "tags": [
+    "streams",
+    "milky-way",
+    "dynamics"
+  ],
+  "internal": "Author list, title and category checked against arXiv:2612.15636v1 (submitted 2026-12-09) on 2026-12-14. arXiv comments: submitted to ApJ Letters; venue left out until config/journals.json has a short name for it. Chandra's ORCID not yet recorded."
+}
