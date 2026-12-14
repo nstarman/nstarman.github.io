@@ -27,7 +27,8 @@
     },
     {
       "family": "Chandra",
-      "given": "Vedant"
+      "given": "Vedant",
+      "orcid": "0000-0002-0572-8012"
     },
     {
       "family": "Starkman",
@@ -60,5 +61,5 @@
     "milky-way",
     "dynamics"
   ],
-  "internal": "Author list, title and category checked against arXiv:2612.15636v1 (submitted 2026-12-09) on 2026-12-14. arXiv comments: submitted to ApJ Letters; venue left out until config/journals.json has a short name for it. Chandra's ORCID not yet recorded."
+  "internal": "Author list, title and category checked against arXiv:2612.15636v1 (submitted 2026-12-09) on 2026-12-14. arXiv comments: submitted to ApJ Letters; venue left out until config/journals.json has a short name for it. Chandra's ORCID from his ApJ 2024 paper and his own website."
 }
