@@ -1,0 +1,26 @@
+{
+  "$schema": "../schema/item.schema.json",
+  "id": "iaifi-junior-investigator",
+  "type": "position",
+  "cvs": [
+    "np",
+    "2page"
+  ],
+  "date": {
+    "start": "2026-12",
+    "present": true
+  },
+  "title": "Junior Investigator",
+  "institution": "NSF AI Institute for Artificial Intelligence and Fundamental Interactions (IAIFI)",
+  "institutionNames": [
+    "NSF AI Institute for Artificial Intelligence and Fundamental Interactions",
+    "IAIFI"
+  ],
+  "location": "Cambridge, MA, USA",
+  "links": [
+    {
+      "rel": "homepage",
+      "url": "https://iaifi.org/"
+    }
+  ]
+}
