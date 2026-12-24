@@ -1,0 +1,129 @@
+{
+  "$schema": "../schema/item.schema.json",
+  "id": "orphan-chenab-kink",
+  "type": "publication",
+  "cvs": [],
+  "date": {
+    "start": "2026-12"
+  },
+  "title": "A kink in the Orphan-Chenab stream constrains the past orbit of the LMC",
+  "shortTitle": "A Kink in the Orphan-Chenab Stream",
+  "nickTitle": "A Kink in the OC Stream",
+  "status": "in-prep",
+  "entryType": "misc",
+  "refereed": "journal",
+  "authors": [
+    {
+      "family": "Erkal",
+      "given": "Denis",
+      "orcid": "0000-0002-8448-5505"
+    },
+    {
+      "family": "Koposov",
+      "given": "Sergey E.",
+      "orcid": "0000-0003-2644-135X"
+    },
+    {
+      "family": "Li",
+      "given": "Ting S.",
+      "orcid": "0000-0002-9110-6163"
+    },
+    {
+      "family": "Newton",
+      "given": "Oliver",
+      "orcid": "0000-0002-2769-9507"
+    },
+    {
+      "family": "Cullinane",
+      "given": "Lara R.",
+      "orcid": "0000-0001-8536-0547"
+    },
+    {
+      "family": "Da Costa",
+      "given": "Gary S.",
+      "orcid": "0000-0001-7019-649X"
+    },
+    {
+      "family": "Ji",
+      "given": "Alexander P.",
+      "orcid": "0000-0002-4863-8842"
+    },
+    {
+      "family": "Kuehn",
+      "given": "Kyler",
+      "orcid": "0000-0003-0120-0808"
+    },
+    {
+      "family": "Lewis",
+      "given": "Geraint F.",
+      "orcid": "0000-0003-3081-9319"
+    },
+    {
+      "family": "Limberg",
+      "given": "Guilherme",
+      "orcid": "0000-0002-9269-8287"
+    },
+    {
+      "family": "Martell",
+      "given": "Sarah L.",
+      "orcid": "0000-0002-3430-4163"
+    },
+    {
+      "family": "McKenzie",
+      "given": "Madeleine",
+      "orcid": "0000-0002-1715-1257"
+    },
+    {
+      "family": "Mura-Guzmán",
+      "given": "Aldo",
+      "orcid": "0000-0003-1711-1981"
+    },
+    {
+      "family": "Pace",
+      "given": "Andrew B.",
+      "orcid": "0000-0002-6021-8760"
+    },
+    {
+      "family": "Shipp",
+      "given": "Nora",
+      "orcid": "0000-0003-2497-091X"
+    },
+    {
+      "family": "Usman",
+      "given": "Sam A.",
+      "orcid": "0000-0003-0918-7185"
+    },
+    {
+      "family": "Yang",
+      "given": "Yong",
+      "orcid": "0000-0001-7609-1947"
+    },
+    {
+      "family": "Zucker",
+      "given": "Daniel B.",
+      "orcid": "0000-0003-1124-8477"
+    },
+    {
+      "family": "Starkman",
+      "given": "Nathaniel",
+      "me": true,
+      "orcid": "0000-0003-3954-3291"
+    }
+  ],
+  "arxiv": "2612.37648",
+  "primaryClass": "astro-ph.GA",
+  "links": [
+    {
+      "rel": "preprint",
+      "url": "https://arxiv.org/abs/2612.37648",
+      "label": "arXiv:2612.37648"
+    }
+  ],
+  "tags": [
+    "streams",
+    "milky-way",
+    "dark-matter",
+    "dynamics"
+  ],
+  "internal": "Author list, title and category from the arXiv:2612.37648v1 record (submitted 2026-12-22), read through the Valency index on 2026-12-24. arXiv comments: \"To be submitted to OJAp\", so in-prep, and in no short CV like the other in-prep papers; once it is submitted, set status submitted and cvs np. ORCIDs from the Crossref records of doi:10.3847/1538-3881/abacb6, 10.3847/1538-4357/adc57c, 10.1093/mnras/stae185 and 10.1093/mnras/staf464; Newton's from the Surrey staff page."
+}
