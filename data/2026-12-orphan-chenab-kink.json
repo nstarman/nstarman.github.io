@@ -2,9 +2,7 @@
   "$schema": "../schema/item.schema.json",
   "id": "orphan-chenab-kink",
   "type": "publication",
-  "cvs": [
-    "np"
-  ],
+  "cvs": [],
   "date": {
     "start": "2026-12"
   },
@@ -127,5 +125,5 @@
     "dark-matter",
     "dynamics"
   ],
-  "internal": "Author list, title and category from the arXiv:2612.37648v1 record (submitted 2026-12-22), read through the Valency index on 2026-12-24. arXiv comments: \"To be submitted to OJAp\", so in-prep; set submitted once it is. ORCIDs from the Crossref records of doi:10.3847/1538-3881/abacb6, 10.3847/1538-4357/adc57c, 10.1093/mnras/stae185 and 10.1093/mnras/staf464; Newton's from the Surrey staff page."
+  "internal": "Author list, title and category from the arXiv:2612.37648v1 record (submitted 2026-12-22), read through the Valency index on 2026-12-24. arXiv comments: \"To be submitted to OJAp\", so in-prep, and in no short CV like the other in-prep papers; once it is submitted, set status submitted and cvs np. ORCIDs from the Crossref records of doi:10.3847/1538-3881/abacb6, 10.3847/1538-4357/adc57c, 10.1093/mnras/stae185 and 10.1093/mnras/staf464; Newton's from the Surrey staff page."
 }
