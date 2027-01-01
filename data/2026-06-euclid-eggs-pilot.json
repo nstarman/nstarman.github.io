@@ -155,5 +155,5 @@
     "alt": "Stellar stream tracks from 13 Euclid galaxies, drawn as magenta curves and stacked over one host galaxy, as if every stream orbits a common center.",
     "description": "Stellar streams around 13 galaxies in Euclid’s first quick data release give a joint measurement of their dark matter halos’ shape: consistent with spherical, with a mild preference for flattening, q = 0.95 (+0.05, −0.10), in line with ΛCDM. A stream’s shape on the sky constrains the shape and center of its host’s halo, complementing weak lensing. These galaxies are seen up to about 4 billion years in the past, and Euclid is expected to find thousands more streams."
   },
-  "citations": 1
+  "citations": 3
 }
