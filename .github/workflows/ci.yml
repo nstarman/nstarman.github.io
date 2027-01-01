@@ -186,7 +186,7 @@ jobs:
             --branch=pr-${{ github.event.number }}
 
       - if: steps.guard.outputs.ready == 'true'
-        uses: marocchino/sticky-pull-request-comment@v3
+        uses: marocchino/sticky-pull-request-comment@v4
         with:
           header: preview
           message: |
