@@ -122,5 +122,5 @@
     "description": "This method traces a stellar stream’s path and its uncertainty without assuming any model of the Galaxy. It first puts the stars in order along the stream, then fits the path through them. It works on simulated streams and on real ones like Palomar 5 and GD-1, and is available as the Python package TrackStream."
   },
   "bibcode": "2023MNRAS.522.5022S",
-  "citations": 5
+  "citations": 6
 }
