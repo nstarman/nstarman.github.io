@@ -2688,6 +2688,52 @@
       ]
     },
     {
+      "orcid": "0000-0002-0572-8012",
+      "name": "Vedant Chandra",
+      "affiliations": [
+        {
+          "organization": "Center for Astrophysics Harvard & Smithsonian",
+          "city": "Cambridge",
+          "region": "Massachusetts",
+          "country": "US",
+          "role": "Graduate Student",
+          "kind": "employment",
+          "start": "2021-09",
+          "end": null
+        },
+        {
+          "organization": "Space Telescope Science Institute",
+          "city": "Baltimore",
+          "region": "Maryland",
+          "country": "US",
+          "role": "Research Intern",
+          "kind": "employment",
+          "start": "2020-05",
+          "end": "2021-05"
+        },
+        {
+          "organization": "Johns Hopkins University",
+          "city": "Baltimore",
+          "region": "MD",
+          "country": "US",
+          "role": "Student Researcher",
+          "kind": "employment",
+          "start": "2019-01",
+          "end": "2021-06"
+        },
+        {
+          "organization": "Johns Hopkins University",
+          "city": "Baltimore",
+          "region": "MD",
+          "country": "US",
+          "role": "Bachelor of Science in Physics",
+          "kind": "education",
+          "start": "2017-08",
+          "end": null
+        }
+      ]
+    },
+    {
       "orcid": "0000-0002-0479-7235",
       "name": "Wolfgang E. Kerzendorf",
       "affiliations": [
