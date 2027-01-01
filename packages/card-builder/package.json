@@ -27,7 +27,7 @@
   "dependencies": {
     "@nstarkman/collaborator-map": "20261028.0.1",
     "@nstarkman/data-resolver": "20261028.0.1",
-    "temml": "^0.14.0"
+    "temml": "^0.14.1"
   },
   "publishConfig": {
     "access": "public",
