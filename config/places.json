@@ -220,6 +220,11 @@
       "lon": 13.256,
       "matched": "Jesi, Ancona, Marche, 60035, Italia"
     },
+    "Johns Hopkins University": {
+      "lat": 39.3302,
+      "lon": -76.6219,
+      "matched": "Johns Hopkins University, 3400, North Charles Street, Charles Village, Baltimore, Maryland, 21218, United States"
+    },
     "Københavns Universitet": {
       "sameAs": "University of Copenhagen"
     },
